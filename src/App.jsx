@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 import { usePasswordGenerator } from './hooks/usePasswordGenerator';
 import { useToast } from './components/Toast';
@@ -214,6 +215,7 @@ export default function App() {
       </div>
 
       {toastNode}
+      <Analytics />
     </div>
   );
 }
